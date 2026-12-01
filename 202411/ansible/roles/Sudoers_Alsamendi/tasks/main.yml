@@ -1,0 +1,18 @@
+---
+- name: "Crear grupo G_Profesores"
+  group:
+    name: G_Profesores
+    state: present
+
+- name: "Agregar usuario Profesor al grupo G_Profesores"
+  user:
+    name: Profesor
+    groups: G_Profesores
+    append: yes
+
+- name: "Configurar sudo sin password para G_Profesores"
+  copy:
+    dest: /etc/sudoers.d/Alsamendi
+    content: "%G_Profesores ALL=(ALL) NOPASSWD: ALL\n"
+    mode: '0440'
+    validate: 'visudo -cf %s'

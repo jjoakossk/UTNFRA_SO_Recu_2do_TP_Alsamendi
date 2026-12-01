@@ -1,0 +1,16 @@
+---
+- name: "Rol: 2PRecuperatorio"
+  debug:
+    msg: "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+
+- name: "Escribir datos del sistema y alumno en web/file/info.txt"
+  copy:
+    dest: "/home/jalsamendi/UTN-FRA_SO_Examenes/202411/docker/web/file/info.txt"
+    content: |
+      Alumno: Joaquin Alsamendi
+      Division: 111
+      Hostname: {{ ansible_hostname }}
+      Distro: {{ ansible_distribution }} {{ ansible_distribution_version }}
+      IP: {{ ansible_default_ipv4.address | default('127.0.0.1') }}
+      Cores: {{ ansible_processor_vcpus }}
+  when: inventory_hostname == 'localhost'

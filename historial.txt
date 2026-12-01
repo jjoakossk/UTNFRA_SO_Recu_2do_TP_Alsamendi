@@ -1,0 +1,702 @@
+    1  sudo apt-get update && sudo apt-get install -y git tree
+    2  git clone https://github.com/sofiasartori/UTN-FRA_SO_Examenes.git
+    3  ./UTN-FRA_SO_Examenes/202411/script_Precondicion.sh
+    4  source ~/.bashrc
+    5  source  ~/.bashrc  && history -a 
+    6  sudo apt-get install -y ca-certificates curl
+    7  sudo install -m 0755 -d /etc/apt/keyrings
+    8  sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+    9  sudo chmod a+r /etc/apt/keyrings/docker.asc
+   10  echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+   11  sudo apt-get update
+   12  sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin ansible
+   13  sudo usermod -aG docker jalsamendi
+   14  sudo systemctl enable --now docker
+   15  Bash
+   16  cd ~
+   17  git clone https://github.com/sofiasartori/UTN-FRA_SO_Examenes.git
+   18  ./UTN-FRA_SO_Examenes/202411/script_Precondicion.sh
+   19  Bash
+   20  source ~/.bashrc
+   21  tail -n 5 ~/.bashrc
+   22  history | tail -n 5
+   23  Bash
+   24  git clone https://github.com/alsamendijoaquin/UTNFRA_SO_Recu_2do_TP_Alsamendi.git
+   25  Bash
+   26  cd ~
+   27  git clone https://github.com/jjoakossk/UTNFRA_SO_Recu_2do_TP_Alsamendi.git
+   28  git config --global user.name "jjoakossk"
+   29  git config --global user.email "alsamendijoaquin@gmail.com"
+   30  Bash
+   31  cd ~
+   32  git clone https://github.com/jjoakossk/UTNFRA_SO_Recu_2do_TP_Alsamendi.git
+   33  git config --global user.name "jjoakossk"
+   34  git config --global user.email "alsamendijoaquin@gmail.com"
+   35  cd ~
+   36  git clone https://github.com/jjoakossk/UTNFRA_SO_Recu_2do_TP_Alsamendi.git
+   37  at ~/UTN-FRA_SO_Examenes/202411/README.md 2>/dev/null || find ~/UTN-FRA_SO_Examenes/202411/ -maxdepth 2
+   38  cat ~/UTN-FRA_SO_Examenes/202411/script_Precondicion.sh ~/UTN-FRA_SO_Examenes/202411/_checks/check_A.sh
+   39  Bash
+   40  cd ~
+   41  mkdir -p UTNFRA_SO_Recu_2do_TP_Alsamendi
+   42  cd UTNFRA_SO_Recu_2do_TP_Alsamendi
+   43  echo "# UTNFRA_SO_Recu_2do_TP_Alsamendi" >> README.md
+   44  git init
+   45  git add README.md
+   46  git commit -m "first commit"
+   47  git branch -M main
+   48  git remote add origin https://github.com/jjoakossk/UTNFRA_SO_Recu_2do_TP_Alsamendi.git
+   49  git push -u origin main
+   50  cd ~/UTNFRA_SO_Recu_2do_TP_Alsamendi
+   51  git remote set-url origin https://github.com/jjoakossk/UTNFRA_SO_Recu_2do_TP_Alsamendi.git
+   52  git branch -M main
+   53  git push -u origin main
+   54  [200~ssh-keygen -t ed25519 -C "jjoakossk" -f ~/.ssh/id_ed25519 -N ""
+   55  cat ~/.ssh/id_ed25519.pub~
+   56  ssh-keygen -t ed25519 -C "jjoakossk" -f ~/.ssh/id_ed25519 -N ""
+   57  cat ~/.ssh/id_ed25519.pub
+   58  Bash
+   59  cd ~/UTNFRA_SO_Recu_2do_TP_Alsamendi
+   60  git remote set-url origin git@github.com:jjoakossk/UTNFRA_SO_Recu_2do_TP_Alsamendi.git
+   61  git push -u origin main
+   62  cat ~/UTN-FRA_SO_Examenes/202411/script_Precondicion.sh ~/UTN-FRA_SO_Examenes/202411/_checks/check_A.sh
+   63  Bash
+   64  lsblk
+   65  Bash
+   66  sudo fdisk /dev/sdc << EOF
+   67  n
+   68  p
+   69  1
+   70  t
+   71  8e
+   72  w
+   73  EOF
+   74  sudo fdisk /dev/sdb << EOF
+   75  n
+   76  p
+   77  1
+   78  +512M
+   79  t
+   80  82
+   81  w
+   82  EOF
+   83  sudo partprobe /dev/sdc /dev/sdb
+   84  Bash
+   85  sudo mkswap /dev/sdb1
+   86  sudo swapon /dev/sdb1
+   87  echo "/dev/sdb1 none swap sw 0 0" | sudo tee -a /etc/fstab
+   88  Bash
+   89  sudo pvcreate /dev/sdc1
+   90  sudo vgcreate vg_Datos /dev/sdc1
+   91  sudo lvcreate -L 10M -n lv_docker vg_Datos
+   92  sudo lvcreate -L 1.5G -n lv_multimedia vg_Dato
+   93  Bash
+   94  sudo apt-get update && sudo apt-get install -y lvm2
+   95  lsblk /dev/sdb /dev/sdc
+   96  sudo pvcreate /dev/sdc1
+   97  sudo vgcreate vg_Datos /dev/sdc1
+   98  sudo lvcreate -L 10M -n lv_docker vg_Datos
+   99  sudo lvcreate -L 1.5G -n lv_multimedia vg_Datos
+  100  sudo mkfs.ext4 /dev/mapper/vg_Datos-lv_docker
+  101  sudo mkfs.ext4 /dev/mapper/vg_Datos-lv_multimedia
+  102  sudo systemctl stop docker
+  103  sudo mkdir -p /var/lib/docker /Multimedia
+  104  echo "/dev/mapper/vg_Datos-lv_docker /var/lib/docker ext4 defaults 0 0" | sudo tee -a /etc/fstab
+  105  echo "/dev/mapper/vg_Datos-lv_multimedia /Multimedia ext4 defaults 0 0" | sudo tee -a /etc/fstab
+  106  sudo mount -a
+  107  sudo systemctl start docker
+  108  # Confirmar Swap y montajes
+  109  swapon -s && df -h /var/lib/docker /Multimedia
+  110  TIMESTAMP=$(date +%Y%m%d)
+  111  cat << 'EOF' > ~/RTA_Examen_${TIMESTAMP}/Punto_A.sh
+  112  #!/bin/bash
+  113  sudo fdisk /dev/sdc << FDISK_EOF
+  114  n
+  115  p
+  116  1
+  117  t
+  118  8e
+  119  w
+  120  FDISK_EOF
+  121  sudo fdisk /dev/sdb << FDISK_EOF
+  122  n
+  123  p
+  124  1
+  125  +512M
+  126  t
+  127  82
+  128  w
+  129  FDISK_EOF
+  130  sudo partprobe /dev/sdc /dev/sdb
+  131  sudo mkswap /dev/sdb1
+  132  sudo swapon /dev/sdb1
+  133  echo "/dev/sdb1 none swap sw 0 0" | sudo tee -a /etc/fstab
+  134  sudo pvcreate /dev/sdc1
+  135  sudo vgcreate vg_Datos /dev/sdc1
+  136  sudo lvcreate -L 10M -n lv_docker vg_Datos
+  137  sudo lvcreate -L 1.5G -n lv_multimedia vg_Datos
+  138  sudo mkfs.ext4 /dev/mapper/vg_Datos-lv_docker
+  139  sudo mkfs.ext4 /dev/mapper/vg_Datos-lv_multimedia
+  140  sudo systemctl stop docker
+  141  sudo mkdir -p /var/lib/docker /Multimedia
+  142  echo "/dev/mapper/vg_Datos-lv_docker /var/lib/docker ext4 defaults 0 0" | sudo tee -a /etc/fstab
+  143  echo "/dev/mapper/vg_Datos-lv_multimedia /Multimedia ext4 defaults 0 0" | sudo tee -a /etc/fstab
+  144  sudo mount -a
+  145  sudo systemctl start docker
+  146  EOF
+  147  chmod +x ~/RTA_Examen_${TIMESTAMP}/Punto_A.sh
+  148  ~/UTN-FRA_SO_Examenes/202411/_checks/check_A.sh
+  149  cat ~/UTN-FRA_SO_Examenes/202411/_checks/check_B.sh
+  150  ls -la ~/UTN-FRA_SO_Examenes/202411/bash_script/
+  151  head -n 15 ~/UTN-FRA_SO_Examenes/202411/bash_script/Lista_Animales.txt
+  152  Bash
+  153  sudo apt-get install -y tree
+  154  cat ~/UTN-FRA_SO_Examenes/202411/bash_script/Lista_Animales.txt
+  155  sudo tee /usr/local/bin/Alsamendi_clasif_animales.sh > /dev/null << 'EOF'
+  156  #!/bin/bash
+  157  LISTA=$1
+  158  if [ -z "$LISTA" ] || [ ! -f "$LISTA" ]; then
+  159      echo "Uso: $0 <ruta_lista_animales>"
+  160      exit 1
+  161  fi
+  162  mkdir -p /tmp/Animales/Agua
+  163  mkdir -p /tmp/Animales/Tierra/Mamiferos
+  164  mkdir -p /tmp/Animales/Tierra/Oviparos
+  165  sudo touch /var/animales.txt
+  166  sudo chmod 666 /var/animales.txt
+  167  > /var/animales.txt
+  168  ANT_IFS=$IFS
+  169  IFS=$'\n'
+  170  for LINEA in $(grep -v '^#' "$LISTA" | grep -v '^[[:space:]]*$'); do
+  171      ANIMAL=$(echo "$LINEA" | awk '{print $1}')
+  172      HABITAT=$(echo "$LINEA" | awk '{print $2}')
+  173      FECHA=$(date +"%Y%m%d")
+  174      REGISTRO="${FECHA} - Animal: ${ANIMAL} - Habitat: ${HABITAT} - Code: ${HABITAT}"
+  175      echo "$REGISTRO" >> /var/animales.txt
+  176      case "$HABITAT" in
+  177          AG)
+  178              echo "$REGISTRO" > "/tmp/Animales/Agua/${ANIMAL}.txt"
+  179              ;;
+  180          TM)
+  181              echo "$REGISTRO" > "/tmp/Animales/Tierra/Mamiferos/${ANIMAL}.txt"
+  182              ;;
+  183          TO)
+  184              echo "$REGISTRO" > "/tmp/Animales/Tierra/Oviparos/${ANIMAL}.txt"
+  185              ;;
+  186      esac
+  187  done
+  188  IFS=$ANT_IFS
+  189  EOF
+  190  sudo chmod +x /usr/local/bin/Alsamendi_clasif_animales.sh
+  191  sudo tee /usr/local/bin/Alsamendi_clasif_animales.sh > /dev/null << 'EOF'
+  192  #!/bin/bash
+  193  LISTA=$1
+  194  if [ -z "$LISTA" ] || [ ! -f "$LISTA" ]; then
+  195      echo "Uso: $0 <ruta_lista_animales>"
+  196      exit 1
+  197  fi
+  198  mkdir -p /tmp/Animales/Agua
+  199  mkdir -p /tmp/Animales/Tierra/Mamiferos
+  200  mkdir -p /tmp/Animales/Tierra/Oviparos
+  201  sudo touch /var/animales.txt
+  202  sudo chmod 666 /var/animales.txt
+  203  > /var/animales.txt
+  204  ANT_IFS=$IFS
+  205  IFS=$'\n'
+  206  for LINEA in $(grep -v '^#' "$LISTA" | grep -v '^[[:space:]]*$'); do
+  207      ANIMAL=$(echo "$LINEA" | awk '{print $1}')
+  208      HABITAT=$(echo "$LINEA" | awk '{print $2}')
+  209      FECHA=$(date +"%Y%m%d")
+  210      REGISTRO="${FECHA} - Animal: ${ANIMAL} - Habitat: ${HABITAT} - Code: ${HABITAT}"
+  211      echo "$REGISTRO" >> /var/animales.txt
+  212      case "$HABITAT" in
+  213          AG)
+  214              echo "$REGISTRO" > "/tmp/Animales/Agua/${ANIMAL}.txt"
+  215              ;;
+  216          TM)
+  217              echo "$REGISTRO" > "/tmp/Animales/Tierra/Mamiferos/${ANIMAL}.txt"
+  218              ;;
+  219          TO)
+  220              echo "$REGISTRO" > "/tmp/Animales/Tierra/Oviparos/${ANIMAL}.txt"
+  221              ;;
+  222      esac
+  223  done
+  224  IFS=$ANT_IFS
+  225  EOF
+  226  sudo chmod +x /usr/local/bin/Alsamendi_clasif_animales.sh
+  227  TIMESTAMP=$(date +%Y%m%d)
+  228  cat << 'EOF' > ~/RTA_Examen_${TIMESTAMP}/Punto_B.sh
+  229  #!/bin/bash
+  230  /usr/local/bin/Alsamendi_clasif_animales.sh ~/UTN-FRA_SO_Examenes/202411/bash_script/Lista_Animales.txt
+  231  EOF
+  232  chmod +x ~/RTA_Examen_${TIMESTAMP}/Punto_B.sh
+  233  ~/UTN-FRA_SO_Examenes/202411/_checks/check_B.sh
+  234  cat ~/UTN-FRA_SO_Examenes/202411/_checks/check_C.sh
+  235  ls -la ~/UTN-FRA_SO_Examenes/202411/docker/
+  236  cat ~/UTN-FRA_SO_Examenes/202411/docker/docker-compose.yml 2>/dev/null
+  237  Bash
+  238  ls -la ~/UTN-FRA_SO_Examenes/202411/docker/web/
+  239  find ~/UTN-FRA_SO_Examenes/202411/docker/web/ -type f -exec head -n 40 {} +
+  240  Bash
+  241  cd ~/UTN-FRA_SO_Examenes/202411/docker
+  242  sed -i 's/Tu-Nombre Tu-Apellido/Joaquin Alsamendi/g' web/index.html
+  243  sed -i 's/Tu-Division/111/g' web/index.html
+  244  cat << 'EOF' > Dockerfile
+  245  FROM nginx:latest
+  246  COPY web /usr/share/nginx/html
+  247  EOF
+  248  docker build -t jjoakossk/web2-alsamendi:latest .
+  249  Bash
+  250  docker login -u jjoakossk
+  251  docker push jjoakossk/web2-alsamendi:latest
+  252  Bash
+  253  cd ~/UTN-FRA_SO_Examenes/202411/docker
+  254  # 1. Login en Docker Hub y push de la imagen
+  256  docker push jjoakossk/web2-alsamendi:latest
+  257  # 2. Configurar docker-compose.yml y levantar el servicio
+  258  cat << 'EOF' > docker-compose.yml
+  259  version: '3'
+  260  services:
+  261    web:
+  262      image: jjoakossk/web2-alsamendi:latest
+  263      ports:
+  264        - "81:80"
+  265      volumes:
+  266        - ./web/file:/usr/share/nginx/html/file
+  267  EOF
+  268  docker compose up -d
+  269  # 3. Guardar comandos en Punto_C.sh y ejecutar check_C.sh
+  270  TIMESTAMP=$(date +%Y%m%d)
+  271  cat << 'EOF' > ~/RTA_Examen_${TIMESTAMP}/Punto_C.sh
+  272  #!/bin/bash
+  273  cd ~/UTN-FRA_SO_Examenes/202411/docker
+  274  sed -i 's/Tu-Nombre Tu-Apellido/Joaquin Alsamendi/g' web/index.html
+  275  sed -i 's/Tu-Division/111/g' web/index.html
+  276  cat << 'DOCKER_EOF' > Dockerfile
+  277  FROM nginx:latest
+  278  COPY web /usr/share/nginx/html
+  279  DOCKER_EOF
+  280  docker build -t jjoakossk/web2-alsamendi:latest .
+  281  docker push jjoakossk/web2-alsamendi:latest
+  282  cat << 'COMPOSE_EOF' > docker-compose.yml
+  283  version: '3'
+  284  services:
+  285    web:
+  286      image: jjoakossk/web2-alsamendi:latest
+  287      ports:
+  288        - "81:80"
+  289      volumes:
+  290        - ./web/file:/usr/share/nginx/html/file
+  291  COMPOSE_EOF
+  292  docker compose up -d
+  293  EOF
+  294  chmod +x ~/RTA_Examen_${TIMESTAMP}/Punto_C.sh
+  295  ~/UTN-FRA_SO_Examenes/202411/_checks/check_C.sh
+  296  # 4. Mostrar el contenido de check_D.sh para arrancar el último punto
+  297  cat ~/UTN-FRA_SO_Examenes/202411/_checks/check_D.sh
+  298  Docker
+  299  CONTAINER ID   IMAGE                             COMMAND                  CREATED        STATUS                  PORTS                                 NAMES
+  300  d3da92248808   jjoakossk/web2-alsamendi:latest   "/docker-entrypoint.…"   1 second ago   Up Less than a second   0.0.0.0:81->80/tcp, [::]:81->80/tcp   docker-web-1
+  301  <html lang="es">
+  302  <head>
+  303  </head>
+  304  <body>
+  305  </body>
+  306  </html>
+  307  cat /home/jalsamendi/RTA_Examen_20261201/Punto_C.sh
+  308  #!/bin/bash
+  309  cd ~/UTN-FRA_SO_Examenes/202411/docker
+  310  sed -i 's/Tu-Nombre Tu-Apellido/Joaquin Alsamendi/g' web/index.html
+  311  sed -i 's/Tu-Division/111/g' web/index.html
+  312  cat << 'DOCKER_EOF' > Dockerfile
+  313  FROM nginx:latest
+  314  COPY web /usr/share/nginx/html
+  315  DOCKER_EOF
+  316  docker build -t jjoakossk/web2-alsamendi:latest .
+  317  docker push jjoakossk/web2-alsamendi:latest
+  318  cat << 'COMPOSE_EOF' > docker-compose.yml
+  319  version: '3'
+  320  services:
+  321    web:
+  322      image: jjoakossk/web2-alsamendi:latest
+  323      ports:
+  324        - "81:80"
+  325      volumes:
+  326        - ./web/file:/usr/share/nginx/html/file
+  327  COMPOSE_EOF
+  328  docker compose up -d
+  329  -------------------------------------------------------------
+  330  #!/bin/bash
+  331  TIMESTAMP=$(date +%Y%m%d)
+  332  PUNTO="D"
+  333  # ---
+  334  clear
+  335  echo "Ansible: "
+  336  cat ../ansible/playbook.yml
+  337  echo 
+  338  # --- Comandos usados:
+  339  echo
+  340  echo "cat $HOME/RTA_Examen_${TIMESTAMP}/Punto_${PUNTO}.sh"
+  341  echo
+  342  cat $HOME/RTA_Examen_${TIMESTAMP}/Punto_${PUNTO}.sh
+  343  echo "-------------------------------------------------------------"
+  344  echo
+  345  jalsamendi@ubunturp2:~/UTN-FRA_SO_Examenes/202411/docker$ 
+  346  Docker
+  347  CONTAINER ID   IMAGE                             COMMAND                  CREATED        STATUS                  PORTS                                 NAMES
+  348  d3da92248808   jjoakossk/web2-alsamendi:latest   "/docker-entrypoint.…"   1 second ago   Up Less than a second   0.0.0.0:81->80/tcp, [::]:81->80/tcp   docker-web-1
+  349  <html lang="es">
+  350  <head>
+  351  </head>
+  352  <body>
+  353  </body>
+  354  </html>
+  355  cat /home/jalsamendi/RTA_Examen_20261201/Punto_C.sh
+  356  #!/bin/bash
+  357  cd ~/UTN-FRA_SO_Examenes/202411/docker
+  358  sed -i 's/Tu-Nombre Tu-Apellido/Joaquin Alsamendi/g' web/index.html
+  359  sed -i 's/Tu-Division/111/g' web/index.html
+  360  cat << 'DOCKER_EOF' > Dockerfile
+  361  FROM nginx:latest
+  362  COPY web /usr/share/nginx/html
+  363  DOCKER_EOF
+  364  docker build -t jjoakossk/web2-alsamendi:latest .
+  365  docker push jjoakossk/web2-alsamendi:latest
+  366  cat << 'COMPOSE_EOF' > docker-compose.yml
+  367  version: '3'
+  368  services:
+  369    web:
+  370      image: jjoakossk/web2-alsamendi:latest
+  371      ports:
+  372        - "81:80"
+  373      volumes:
+  374        - ./web/file:/usr/share/nginx/html/file
+  375  COMPOSE_EOF
+  376  docker compose up -d
+  377  -------------------------------------------------------------
+  378  #!/bin/bash
+  379  TIMESTAMP=$(date +%Y%m%d)
+  380  PUNTO="D"
+  381  # ---
+  382  clear
+  383  echo "Ansible: "
+  384  cat ../ansible/playbook.yml
+  385  echo 
+  386  # --- Comandos usados:
+  387  echo
+  388  echo "cat $HOME/RTA_Examen_${TIMESTAMP}/Punto_${PUNTO}.sh"
+  389  echo
+  390  cat $HOME/RTA_Examen_${TIMESTAMP}/Punto_${PUNTO}.sh
+  391  echo "-------------------------------------------------------------"
+  392  echo
+  393  jalsamendi@ubunturp2:~/UTN-FRA_SO_Examenes/202411/docker$ 
+  394  Bash
+  395  find ~/UTN-FRA_SO_Examenes/202411/ansible/ -type f -exec head -n 60 {} +
+  396  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  397  which ansible-playbook || (sudo apt-get update && sudo apt-get install -y ansible)
+  398  sed -i 's|roles_path =/tmp:../|roles_path = ./roles:/tmp:../|g' ansible.cfg
+  399  sed -i 's|127.0.0.1|127.0.0.1 ansible_connection=local|g' inventory/hosts
+  400  cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles
+  401  ansible-galaxy init Crea_Carpetas_Alsamendi
+  402  ansible-galaxy init Cambia_Propiedad_Alsamendi
+  403  ansible-galaxy init Sudoers_Alsamendi
+  404  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  405  # Rol 1: 2PRecuperatorio (actualiza web/file/info.txt con datos del sistema y alumno)
+  406  cat << 'EOF' > roles/2PRecuperatorio/tasks/main.yml
+  407  ---
+  408  - name: "Rol: 2PRecuperatorio"
+  409    debug:
+  410      msg: "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+  411  - name: "Escribir datos del sistema y alumno en web/file/info.txt"
+  412    copy:
+  413      dest: "{{ ansible_env.HOME }}/UTN-FRA_SO_Examenes/202411/docker/web/file/info.txt"
+  414      content: |
+  415        Alumno: Joaquin Alsamendi
+  416        Division: 111
+  417        Hostname: {{ ansible_hostname }}
+  418        Distro: {{ ansible_distribution }} {{ ansible_distribution_version }}
+  419        IP: {{ ansible_default_ipv4.address | default('127.0.0.1') }}
+  420        Cores: {{ ansible_processor_vcpus }}
+  421    when: inventory_hostname == 'localhost'
+  422  EOF
+  423  # Rol 2: Crea_Carpetas_Alsamendi
+  424  cat << 'EOF' > roles/Crea_Carpetas_Alsamendi/tasks/main.yml
+  425  ---
+  426  - name: "Crear directorios en /tmp/2PRecuperatorio"
+  427    file:
+  428      path: "{{ item }}"
+  429      state: directory
+  430      mode: '0755'
+  431    loop:
+  432      - /tmp/2PRecuperatorio
+  433      - /tmp/2PRecuperatorio/Alumno
+  434      - /tmp/2PRecuperatorio/Profesor
+  435  EOF
+  436  # Rol 3: Cambia_Propiedad_Alsamendi
+  437  cat << 'EOF' > roles/Cambia_Propiedad_Alsamendi/tasks/main.yml
+  438  ---
+  439  - name: "Asegurar usuarios Alumno y Profesor"
+  440    user:
+  441      name: "{{ item }}"
+  442      state: present
+  443    loop:
+  444      - Alumno
+  445      - Profesor
+  446  - name: "Cambiar propiedad de las carpetas en /tmp/2PRecuperatorio"
+  447    file:
+  448      path: "/tmp/2PRecuperatorio/{{ item }}"
+  449      owner: "{{ item }}"
+  450      group: "{{ item }}"
+  451      recurse: yes
+  452    loop:
+  453      - Alumno
+  454      - Profesor
+  455  EOF
+  456  # Rol 4: Sudoers_Alsamendi
+  457  cat << 'EOF' > roles/Sudoers_Alsamendi/tasks/main.yml
+  458  ---
+  459  - name: "Crear grupo G_Profesores"
+  460    group:
+  461      name: G_Profesores
+  462      state: present
+  463  - name: "Agregar usuario Profesor al grupo G_Profesores"
+  464    user:
+  465      name: Profesor
+  466      groups: G_Profesores
+  467      append: yes
+  468  - name: "Configurar sudo sin password para G_Profesores"
+  469    copy:
+  470      dest: /etc/sudoers.d/Alsamendi
+  471      content: "%G_Profesores ALL=(ALL) NOPASSWD: ALL\n"
+  472      mode: '0440'
+  473      validate: 'visudo -cf %s'
+  474  EOF
+  475  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  476  cat << 'EOF' > playbook.yml
+  477  ---
+  478  - hosts: all
+  479    become: yes
+  480    tasks:
+  481      - include_role:
+  482          name: 2PRecuperatorio
+  483      - include_role:
+  484          name: Crea_Carpetas_Alsamendi
+  485      - include_role:
+  486          name: Cambia_Propiedad_Alsamendi
+  487      - include_role:
+  488          name: Sudoers_Alsamendi
+  489      - name: "Otra tarea"
+  490        debug:
+  491          msg: "Despues de la ejecucion del rol"
+  492  EOF
+  493  ansible-playbook -i inventory/hosts playbook.yml --ask-become-pass
+  494  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  495  cat << 'EOF' > playbook.yml
+  496  ---
+  497  - hosts: all
+  498    become: yes
+  499    tasks:
+  500      - include_role:
+  501          name: 2PRecuperatorio
+  502      - include_role:
+  503          name: Crea_Carpetas_Alsamendi
+  504      - include_role:
+  505          name: Cambia_Propiedad_Alsamendi
+  506      - include_role:
+  507          name: Sudoers_Alsamendi
+  508      - name: "Otra tarea"
+  509        debug:
+  510          msg: "Despues de la ejecucion del rol"
+  511  EOF
+  512  ansible-playbook -i inventory/hosts playbook.yml --ask-become-pass
+  513  TIMESTAMP=$(date +%Y%m%d)
+  514  cat << 'EOF' > ~/RTA_Examen_${TIMESTAMP}/Punto_D.sh
+  515  #!/bin/bash
+  516  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  517  ansible-playbook -i inventory/hosts playbook.yml
+  518  EOF
+  519  chmod +x ~/RTA_Examen_${TIMESTAMP}/Punto_D.sh
+  520  ~/UTN-FRA_SO_Examenes/202411/_checks/check_D.sh
+  521  TIMESTAMP=$(date +%Y%m%d)
+  522  cat << 'EOF' > ~/RTA_Examen_${TIMESTAMP}/Punto_D.sh
+  523  #!/bin/bash
+  524  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  525  ansible-playbook -i inventory/hosts playbook.yml
+  526  EOF
+  527  chmod +x ~/RTA_Examen_${TIMESTAMP}/Punto_D.sh
+  528  ~/UTN-FRA_SO_Examenes/202411/_checks/check_D.sh
+  529  tail -n 30 ~/UTN-FRA_SO_Examenes/202411/ansible/logs/ansible_output.log
+  530  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  531  # 1. Habilitar sudo sin contraseña para jalsamendi (evita el bloqueo del prompt de sudo-rs en Ubuntu 26.04)
+  532  echo "jalsamendi ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/jalsamendi
+  533  sudo chmod 0440 /etc/sudoers.d/jalsamendi
+  534  # 2. Usar ruta explícita /home/jalsamendi en el rol 2PRecuperatorio (porque become: yes cambia HOME a /root)
+  535  cat << 'EOF' > roles/2PRecuperatorio/tasks/main.yml
+  536  ---
+  537  - name: "Rol: 2PRecuperatorio"
+  538    debug:
+  539      msg: "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+  540  - name: "Escribir datos del sistema y alumno en web/file/info.txt"
+  541    copy:
+  542      dest: "/home/jalsamendi/UTN-FRA_SO_Examenes/202411/docker/web/file/info.txt"
+  543      content: |
+  544        Alumno: Joaquin Alsamendi
+  545        Division: 111
+  546        Hostname: {{ ansible_hostname }}
+  547        Distro: {{ ansible_distribution }} {{ ansible_distribution_version }}
+  548        IP: {{ ansible_default_ipv4.address | default('127.0.0.1') }}
+  549        Cores: {{ ansible_processor_vcpus }}
+  550    when: inventory_hostname == 'localhost'
+  551  EOF
+  552  # 3. Ejecutar el playbook de Ansible sin necesidad de --ask-become-pass
+  553  ansible-playbook -i inventory/hosts playbook.yml
+  554  # 4. Guardar en Punto_D.sh y correr el validador check_D.sh
+  555  TIMESTAMP=$(date +%Y%m%d)
+  556  cat << 'EOF' > ~/RTA_Examen_${TIMESTAMP}/Punto_D.sh
+  557  #!/bin/bash
+  558  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  559  ansible-playbook -i inventory/hosts playbook.yml
+  560  EOF
+  561  chmod +x ~/RTA_Examen_${TIMESTAMP}/Punto_D.sh
+  562  ~/UTN-FRA_SO_Examenes/202411/_checks/check_D.sh
+  563  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  564  # 1. Habilitar sudo sin contraseña para jalsamendi (evita el bloqueo del prompt de sudo-rs en Ubuntu 26.04)
+  565  echo "jalsamendi ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/jalsamendi
+  566  sudo chmod 0440 /etc/sudoers.d/jalsamendi
+  567  # 2. Usar ruta explícita /home/jalsamendi en el rol 2PRecuperatorio (porque become: yes cambia HOME a /root)
+  568  cat << 'EOF' > roles/2PRecuperatorio/tasks/main.yml
+  569  ---
+  570  - name: "Rol: 2PRecuperatorio"
+  571    debug:
+  572      msg: "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+  573  - name: "Escribir datos del sistema y alumno en web/file/info.txt"
+  574    copy:
+  575      dest: "/home/jalsamendi/UTN-FRA_SO_Examenes/202411/docker/web/file/info.txt"
+  576      content: |
+  577        Alumno: Joaquin Alsamendi
+  578        Division: 111
+  579        Hostname: {{ ansible_hostname }}
+  580        Distro: {{ ansible_distribution }} {{ ansible_distribution_version }}
+  581        IP: {{ ansible_default_ipv4.address | default('127.0.0.1') }}
+  582        Cores: {{ ansible_processor_vcpus }}
+  583    when: inventory_hostname == 'localhost'
+  584  EOF
+  585  # 3. Ejecutar el playbook de Ansible sin necesidad de --ask-become-pass
+  586  ansible-playbook -i inventory/hosts playbook.yml
+  587  # 4. Guardar en Punto_D.sh y correr el validador check_D.sh
+  588  TIMESTAMP=$(date +%Y%m%d)
+  589  cat << 'EOF' > ~/RTA_Examen_${TIMESTAMP}/Punto_D.sh
+  590  #!/bin/bash
+  591  cd ~/UTN-FRA_SO_Examenes/202411/ansible
+  592  ansible-playbook -i inventory/hosts playbook.yml
+  593  EOF
+  594  chmod +x ~/RTA_Examen_${TIMESTAMP}/Punto_D.sh
+  595  ~/UTN-FRA_SO_Examenes/202411/_checks/check_D.sh
+  596  TIMESTAMP=$(date +%Y%m%d)
+  597  ls -l ~/RTA_Examen_${TIMESTAMP}/
+  598  cat ~/UTN-FRA_SO_Examenes/202411/docker/web/file/info.txt
+  599  curl -s http://localhost:81/file/info.txt
+  600  # Revisar qué repositorios Git tenés en tu carpeta personal
+  601  find ~ -maxdepth 2 -name ".git"
+  602  # Subir cambios del repositorio de exámenes
+  603  cd ~/UTN-FRA_SO_Examenes
+  604  git status
+  605  git add .
+  606  git commit -m "Resolucion Recuperatorio 2do Parcial - Joaquin Alsamendi Div 111"
+  607  git push
+  608  # Subir cambios de la carpeta de respuestas (si es un repo separado)
+  609  cd ~/RTA_Examen_${TIMESTAMP}
+  610  git status 2>/dev/null && (git add . && git commit -m "Scripts RTA Examen ${TIMESTAMP} - Alsamendi" && git push)
+  611  Bash
+  612  # En UTN-FRA_SO_Examenes
+  613  cd ~/UTN-FRA_SO_Examenes
+  614  git remote -v
+  615  git remote set-url origin $(git remote get-url origin | sed 's|https://github.com/|git@github.com:|')
+  616  git push
+  617  # En RTA_Examen_20261201 (si es un repositorio Git independiente)
+  618  cd ~/RTA_Examen_20261201
+  619  git remote -v 2>/dev/null
+  620  git remote set-url origin $(git remote get-url origin | sed 's|https://github.com/|git@github.com:|') 2>/dev/null
+  621  git push 2>/dev/null
+  622  ls -la ~
+  623  find / -name ".git" 2>/dev/null
+  624  Bash
+  625  cd ~
+  626  git clone git@github.com:jjoakossk/UTNFRA_SO_RECU_2do_TP_Alsamendi.git
+  627  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  628  # Copiar los 4 scripts de respuesta y las resoluciones de docker/ansible/bash_script
+  629  cp -r ~/RTA_Examen_20261201/* .
+  630  cp -r ~/UTN-FRA_SO_Examenes/202411 .
+  631  # Configurar identidad de Git si todavía no está seteada en esta VM
+  632  git config user.name "Joaquin Alsamendi"
+  633  git config user.email "jjoakossk@users.noreply.github.com"
+  634  # Agregar, commitear y subir todo a tu repo en GitHub
+  635  git add .
+  636  git commit -m "Entrega Recuperatorio 2do Parcial SO - Joaquin Alsamendi Div 111"
+  637  git push -u origin main 2>/dev/null || git push -u origin master
+  638  history > ~/UTNFRA_SO_RECU_2do_TP_Alsamendi/historial.txt
+  639  cp ~/UTNFRA_SO_RECU_2do_TP_Alsamendi/historial.txt ~/RTA_Examen_20261201/
+  640  Bash
+  641  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  642  git add historial.txt
+  643  git commit -m "Agrego historial de comandos"
+  644  git push
+  645  Bash
+  646  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  647  git pull --rebase origin main 2>/dev/null || git pull --rebase origin master
+  648  git push
+  649  Bash
+  650  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  651  git fetch origin
+  652  git branch -a
+  653  Bash
+  654  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  655  git checkout -B main origin/main
+  656  history > historial.txt
+  657  git add historial.txt
+  658  git commit -m "Agrego historial de comandos"
+  659  git push origin main
+  660  Bash
+  661  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  662  git checkout -B main origin/main
+  663  git add historial.txt
+  664  git commit -m "Agrego historial de comandos"
+  665  git push origin main
+  666  Bash
+  667  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  668  git checkout -B main origin/main
+  669  [200~history > historial.txt~
+  670  history > historial.txt
+  671  git add historial.txt
+  672  git commit -m "Agrego historial de comandos"
+  673  git push origin main
+  674  Bash
+  675  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  676  git status
+  677  git log --oneline -n 5
+  678  git pull --no-rebase --allow-unrelated-histories origin main
+  679  git push origin main
+  680  Bash
+  681  mkdir -p /tmp/respaldo_tp
+  682  cp -r ~/UTNFRA_SO_RECU_2do_TP_Alsamendi/* /tmp/respaldo_tp/
+  683  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  684  git merge --abort 2>/dev/null
+  685  git rebase --abort 2>/dev/null
+  686  git fetch origin
+  687  git reset --hard origin/main
+  688  cp -r /tmp/respaldo_tp/* .
+  689  history > historial.txt
+  690  git add -A
+  691  git commit -m "Entrega completa con historial - Joaquin Alsamendi"
+  692  git push origin main
+  693  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi
+  694  # 1. Asegurar que los 4 scripts, las carpetas y el historial estén presentes
+  695  cp -r ~/RTA_Examen_20261201/* . 2>/dev/null
+  696  cp -r ~/UTN-FRA_SO_Examenes/202411 . 2>/dev/null
+  697  history > historial.txt
+  698  # 2. Guardar todo en un commit limpio y forzar la subida a la rama main
+  699  git add -A
+  700  git commit -m "Entrega Recuperatorio 2do Parcial SO - Joaquin Alsamendi Div 111" 2>/dev/null
+  701  git push -f origin main
+  702  Bash
+  703  cd ~/UTNFRA_SO_RECU_2do_TP_Alsamendi

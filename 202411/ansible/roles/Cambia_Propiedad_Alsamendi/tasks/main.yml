@@ -1,0 +1,18 @@
+---
+- name: "Asegurar usuarios Alumno y Profesor"
+  user:
+    name: "{{ item }}"
+    state: present
+  loop:
+    - Alumno
+    - Profesor
+
+- name: "Cambiar propiedad de las carpetas en /tmp/2PRecuperatorio"
+  file:
+    path: "/tmp/2PRecuperatorio/{{ item }}"
+    owner: "{{ item }}"
+    group: "{{ item }}"
+    recurse: yes
+  loop:
+    - Alumno
+    - Profesor

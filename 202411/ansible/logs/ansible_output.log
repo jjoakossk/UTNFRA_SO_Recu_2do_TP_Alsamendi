@@ -1,0 +1,174 @@
+2026-12-01 06:12:43,673 p=13913 u=jalsamendi n=ansible WARNING| [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-12-01 06:12:44,180 p=13913 u=jalsamendi n=ansible INFO| PLAY [all] *********************************************************************
+2026-12-01 06:12:44,203 p=13913 u=jalsamendi n=ansible INFO| TASK [Gathering Facts] *********************************************************
+2026-12-01 06:12:54,961 p=13913 u=jalsamendi n=ansible WARNING| [WARNING]: Host '127.0.0.1' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.
+
+2026-12-01 06:12:54,966 p=13913 u=jalsamendi n=ansible ERROR| [ERROR]: Task failed: Timed out waiting for become success or become password prompt.
+>>> Standard Error
+[sudo: [sudo via ansible, key=tzzagsblyfkwjgscyslcievicolfgxmm] password:] Password:
+
+
+2026-12-01 06:12:54,967 p=13913 u=jalsamendi n=ansible INFO| fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Task failed: Timed out waiting for become success or become password prompt.\n>>> Standard Error\n[sudo: [sudo via ansible, key=tzzagsblyfkwjgscyslcievicolfgxmm] password:] Password:", "unreachable": true}
+2026-12-01 06:12:54,976 p=13913 u=jalsamendi n=ansible WARNING| [WARNING]: Host 'localhost' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.
+
+2026-12-01 06:12:54,977 p=13913 u=jalsamendi n=ansible ERROR| [ERROR]: Task failed: Timed out waiting for become success or become password prompt.
+>>> Standard Error
+[sudo: [sudo via ansible, key=vfackmmgomeqpeszvuyleqhodqjesywo] password:] Password:
+
+
+2026-12-01 06:12:54,978 p=13913 u=jalsamendi n=ansible INFO| fatal: [localhost]: UNREACHABLE! => {"changed": false, "msg": "Task failed: Timed out waiting for become success or become password prompt.\n>>> Standard Error\n[sudo: [sudo via ansible, key=vfackmmgomeqpeszvuyleqhodqjesywo] password:] Password:", "unreachable": true}
+2026-12-01 06:12:54,980 p=13913 u=jalsamendi n=ansible INFO| PLAY RECAP *********************************************************************
+2026-12-01 06:12:54,980 p=13913 u=jalsamendi n=ansible INFO| 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-12-01 06:12:54,984 p=13913 u=jalsamendi n=ansible INFO| localhost                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-12-01 06:13:13,677 p=14822 u=jalsamendi n=ansible WARNING| [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-12-01 06:13:13,929 p=14822 u=jalsamendi n=ansible INFO| PLAY [all] *********************************************************************
+2026-12-01 06:13:13,945 p=14822 u=jalsamendi n=ansible INFO| TASK [Gathering Facts] *********************************************************
+2026-12-01 06:13:24,363 p=14822 u=jalsamendi n=ansible WARNING| [WARNING]: Host '127.0.0.1' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.
+
+2026-12-01 06:13:24,364 p=14822 u=jalsamendi n=ansible ERROR| [ERROR]: Task failed: Timed out waiting for become success or become password prompt.
+>>> Standard Error
+[sudo: [sudo via ansible, key=sxvexaltrlmqvsafsrzjadsapmasibgf] password:] Password:
+
+
+2026-12-01 06:13:24,364 p=14822 u=jalsamendi n=ansible INFO| fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Task failed: Timed out waiting for become success or become password prompt.\n>>> Standard Error\n[sudo: [sudo via ansible, key=sxvexaltrlmqvsafsrzjadsapmasibgf] password:] Password:", "unreachable": true}
+2026-12-01 06:13:24,372 p=14822 u=jalsamendi n=ansible WARNING| [WARNING]: Host 'localhost' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.
+
+2026-12-01 06:13:24,372 p=14822 u=jalsamendi n=ansible ERROR| [ERROR]: Task failed: Timed out waiting for become success or become password prompt.
+>>> Standard Error
+[sudo: [sudo via ansible, key=lamybgsmnimchrwnadpghoslzthulbro] password:] Password:
+
+
+2026-12-01 06:13:24,372 p=14822 u=jalsamendi n=ansible INFO| fatal: [localhost]: UNREACHABLE! => {"changed": false, "msg": "Task failed: Timed out waiting for become success or become password prompt.\n>>> Standard Error\n[sudo: [sudo via ansible, key=lamybgsmnimchrwnadpghoslzthulbro] password:] Password:", "unreachable": true}
+2026-12-01 06:13:24,374 p=14822 u=jalsamendi n=ansible INFO| PLAY RECAP *********************************************************************
+2026-12-01 06:13:24,374 p=14822 u=jalsamendi n=ansible INFO| 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-12-01 06:13:24,375 p=14822 u=jalsamendi n=ansible INFO| localhost                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-12-01 06:17:41,944 p=15114 u=jalsamendi n=ansible WARNING| [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-12-01 06:17:42,179 p=15114 u=jalsamendi n=ansible INFO| PLAY [all] *********************************************************************
+2026-12-01 06:17:42,192 p=15114 u=jalsamendi n=ansible INFO| TASK [Gathering Facts] *********************************************************
+2026-12-01 06:17:44,280 p=15114 u=jalsamendi n=ansible WARNING| [WARNING]: Host '127.0.0.1' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.
+
+2026-12-01 06:17:44,280 p=15114 u=jalsamendi n=ansible INFO| ok: [127.0.0.1]
+2026-12-01 06:17:44,322 p=15114 u=jalsamendi n=ansible WARNING| [WARNING]: Host 'localhost' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.
+
+2026-12-01 06:17:44,322 p=15114 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:17:44,337 p=15114 u=jalsamendi n=ansible INFO| TASK [include_role : 2PRecuperatorio] ******************************************
+2026-12-01 06:17:44,409 p=15114 u=jalsamendi n=ansible INFO| included: 2PRecuperatorio for 127.0.0.1, localhost
+2026-12-01 06:17:44,415 p=15114 u=jalsamendi n=ansible INFO| TASK [2PRecuperatorio : Rol: 2PRecuperatorio] **********************************
+2026-12-01 06:17:44,448 p=15114 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-12-01 06:17:44,460 p=15114 u=jalsamendi n=ansible INFO| ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-12-01 06:17:44,467 p=15114 u=jalsamendi n=ansible INFO| TASK [2PRecuperatorio : Escribir datos del sistema y alumno en web/file/info.txt] ***
+2026-12-01 06:17:44,505 p=15114 u=jalsamendi n=ansible INFO| skipping: [127.0.0.1]
+2026-12-01 06:17:45,636 p=15114 u=jalsamendi n=ansible INFO| changed: [localhost]
+2026-12-01 06:17:45,651 p=15114 u=jalsamendi n=ansible INFO| TASK [include_role : Crea_Carpetas_Alsamendi] **********************************
+2026-12-01 06:17:45,713 p=15114 u=jalsamendi n=ansible INFO| included: Crea_Carpetas_Alsamendi for 127.0.0.1, localhost
+2026-12-01 06:17:45,718 p=15114 u=jalsamendi n=ansible INFO| TASK [Crea_Carpetas_Alsamendi : Crear directorios en /tmp/2PRecuperatorio] *****
+2026-12-01 06:17:46,485 p=15114 u=jalsamendi n=ansible INFO| changed: [localhost] => (item=/tmp/2PRecuperatorio)
+2026-12-01 06:17:46,541 p=15114 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=/tmp/2PRecuperatorio)
+2026-12-01 06:17:47,038 p=15114 u=jalsamendi n=ansible INFO| changed: [127.0.0.1] => (item=/tmp/2PRecuperatorio/Alumno)
+2026-12-01 06:17:47,167 p=15114 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=/tmp/2PRecuperatorio/Alumno)
+2026-12-01 06:17:47,642 p=15114 u=jalsamendi n=ansible INFO| changed: [127.0.0.1] => (item=/tmp/2PRecuperatorio/Profesor)
+2026-12-01 06:17:47,671 p=15114 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=/tmp/2PRecuperatorio/Profesor)
+2026-12-01 06:17:47,694 p=15114 u=jalsamendi n=ansible INFO| TASK [include_role : Cambia_Propiedad_Alsamendi] *******************************
+2026-12-01 06:17:47,766 p=15114 u=jalsamendi n=ansible INFO| included: Cambia_Propiedad_Alsamendi for 127.0.0.1, localhost
+2026-12-01 06:17:47,774 p=15114 u=jalsamendi n=ansible INFO| TASK [Cambia_Propiedad_Alsamendi : Asegurar usuarios Alumno y Profesor] ********
+2026-12-01 06:17:48,740 p=15114 u=jalsamendi n=ansible INFO| changed: [localhost] => (item=Alumno)
+2026-12-01 06:17:48,828 p=15114 u=jalsamendi n=ansible INFO| changed: [127.0.0.1] => (item=Alumno)
+2026-12-01 06:17:49,477 p=15114 u=jalsamendi n=ansible INFO| changed: [localhost] => (item=Profesor)
+2026-12-01 06:17:49,505 p=15114 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=Profesor)
+2026-12-01 06:17:49,515 p=15114 u=jalsamendi n=ansible INFO| TASK [Cambia_Propiedad_Alsamendi : Cambiar propiedad de las carpetas en /tmp/2PRecuperatorio] ***
+2026-12-01 06:17:50,126 p=15114 u=jalsamendi n=ansible INFO| changed: [localhost] => (item=Alumno)
+2026-12-01 06:17:50,307 p=15114 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=Alumno)
+2026-12-01 06:17:50,743 p=15114 u=jalsamendi n=ansible INFO| changed: [localhost] => (item=Profesor)
+2026-12-01 06:17:50,798 p=15114 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=Profesor)
+2026-12-01 06:17:50,819 p=15114 u=jalsamendi n=ansible INFO| TASK [include_role : Sudoers_Alsamendi] ****************************************
+2026-12-01 06:17:50,884 p=15114 u=jalsamendi n=ansible INFO| included: Sudoers_Alsamendi for 127.0.0.1, localhost
+2026-12-01 06:17:50,889 p=15114 u=jalsamendi n=ansible INFO| TASK [Sudoers_Alsamendi : Crear grupo G_Profesores] ****************************
+2026-12-01 06:17:51,640 p=15114 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:17:51,654 p=15114 u=jalsamendi n=ansible INFO| changed: [127.0.0.1]
+2026-12-01 06:17:51,662 p=15114 u=jalsamendi n=ansible INFO| TASK [Sudoers_Alsamendi : Agregar usuario Profesor al grupo G_Profesores] ******
+2026-12-01 06:17:52,389 p=15114 u=jalsamendi n=ansible INFO| changed: [127.0.0.1]
+2026-12-01 06:17:52,436 p=15114 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:17:52,443 p=15114 u=jalsamendi n=ansible INFO| TASK [Sudoers_Alsamendi : Configurar sudo sin password para G_Profesores] ******
+2026-12-01 06:17:53,593 p=15114 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:17:53,610 p=15114 u=jalsamendi n=ansible INFO| changed: [127.0.0.1]
+2026-12-01 06:17:53,627 p=15114 u=jalsamendi n=ansible INFO| TASK [Otra tarea] **************************************************************
+2026-12-01 06:17:53,658 p=15114 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-12-01 06:17:53,677 p=15114 u=jalsamendi n=ansible INFO| ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-12-01 06:17:53,678 p=15114 u=jalsamendi n=ansible INFO| PLAY RECAP *********************************************************************
+2026-12-01 06:17:53,679 p=15114 u=jalsamendi n=ansible INFO| 127.0.0.1                  : ok=13   changed=5    unreachable=0    failed=0    skipped=1    rescued=0    ignored=0   
+2026-12-01 06:17:53,679 p=15114 u=jalsamendi n=ansible INFO| localhost                  : ok=14   changed=4    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-12-01 06:18:14,371 p=16135 u=jalsamendi n=ansible WARNING| [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-12-01 06:18:14,608 p=16135 u=jalsamendi n=ansible INFO| PLAY [all] *********************************************************************
+2026-12-01 06:18:14,618 p=16135 u=jalsamendi n=ansible INFO| TASK [Gathering Facts] *********************************************************
+2026-12-01 06:18:16,588 p=16135 u=jalsamendi n=ansible WARNING| [WARNING]: Host '127.0.0.1' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.
+
+2026-12-01 06:18:16,588 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1]
+2026-12-01 06:18:16,633 p=16135 u=jalsamendi n=ansible WARNING| [WARNING]: Host 'localhost' is using the discovered Python interpreter at '/usr/bin/python3.14', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.
+
+2026-12-01 06:18:16,633 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:18:16,643 p=16135 u=jalsamendi n=ansible INFO| TASK [include_role : 2PRecuperatorio] ******************************************
+2026-12-01 06:18:16,703 p=16135 u=jalsamendi n=ansible INFO| included: 2PRecuperatorio for 127.0.0.1, localhost
+2026-12-01 06:18:16,708 p=16135 u=jalsamendi n=ansible INFO| TASK [2PRecuperatorio : Rol: 2PRecuperatorio] **********************************
+2026-12-01 06:18:16,744 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-12-01 06:18:16,752 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-12-01 06:18:16,758 p=16135 u=jalsamendi n=ansible INFO| TASK [2PRecuperatorio : Escribir datos del sistema y alumno en web/file/info.txt] ***
+2026-12-01 06:18:16,788 p=16135 u=jalsamendi n=ansible INFO| skipping: [127.0.0.1]
+2026-12-01 06:18:17,859 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:18:17,881 p=16135 u=jalsamendi n=ansible INFO| TASK [include_role : Crea_Carpetas_Alsamendi] **********************************
+2026-12-01 06:18:17,968 p=16135 u=jalsamendi n=ansible INFO| included: Crea_Carpetas_Alsamendi for 127.0.0.1, localhost
+2026-12-01 06:18:17,974 p=16135 u=jalsamendi n=ansible INFO| TASK [Crea_Carpetas_Alsamendi : Crear directorios en /tmp/2PRecuperatorio] *****
+2026-12-01 06:18:18,731 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=/tmp/2PRecuperatorio)
+2026-12-01 06:18:18,939 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=/tmp/2PRecuperatorio)
+2026-12-01 06:18:19,289 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=/tmp/2PRecuperatorio/Alumno)
+2026-12-01 06:18:19,906 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=/tmp/2PRecuperatorio/Alumno)
+2026-12-01 06:18:20,109 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=/tmp/2PRecuperatorio/Profesor)
+2026-12-01 06:18:20,421 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=/tmp/2PRecuperatorio/Profesor)
+2026-12-01 06:18:20,437 p=16135 u=jalsamendi n=ansible INFO| TASK [include_role : Cambia_Propiedad_Alsamendi] *******************************
+2026-12-01 06:18:20,492 p=16135 u=jalsamendi n=ansible INFO| included: Cambia_Propiedad_Alsamendi for 127.0.0.1, localhost
+2026-12-01 06:18:20,497 p=16135 u=jalsamendi n=ansible INFO| TASK [Cambia_Propiedad_Alsamendi : Asegurar usuarios Alumno y Profesor] ********
+2026-12-01 06:18:21,368 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=Alumno)
+2026-12-01 06:18:21,743 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=Alumno)
+2026-12-01 06:18:22,120 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=Profesor)
+2026-12-01 06:18:22,408 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=Profesor)
+2026-12-01 06:18:22,430 p=16135 u=jalsamendi n=ansible INFO| TASK [Cambia_Propiedad_Alsamendi : Cambiar propiedad de las carpetas en /tmp/2PRecuperatorio] ***
+2026-12-01 06:18:23,187 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=Alumno)
+2026-12-01 06:18:23,350 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=Alumno)
+2026-12-01 06:18:23,967 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => (item=Profesor)
+2026-12-01 06:18:24,057 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => (item=Profesor)
+2026-12-01 06:18:24,086 p=16135 u=jalsamendi n=ansible INFO| TASK [include_role : Sudoers_Alsamendi] ****************************************
+2026-12-01 06:18:24,171 p=16135 u=jalsamendi n=ansible INFO| included: Sudoers_Alsamendi for 127.0.0.1, localhost
+2026-12-01 06:18:24,180 p=16135 u=jalsamendi n=ansible INFO| TASK [Sudoers_Alsamendi : Crear grupo G_Profesores] ****************************
+2026-12-01 06:18:25,111 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1]
+2026-12-01 06:18:25,167 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:18:25,181 p=16135 u=jalsamendi n=ansible INFO| TASK [Sudoers_Alsamendi : Agregar usuario Profesor al grupo G_Profesores] ******
+2026-12-01 06:18:25,851 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1]
+2026-12-01 06:18:25,913 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:18:25,923 p=16135 u=jalsamendi n=ansible INFO| TASK [Sudoers_Alsamendi : Configurar sudo sin password para G_Profesores] ******
+2026-12-01 06:18:26,866 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost]
+2026-12-01 06:18:26,909 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1]
+2026-12-01 06:18:26,929 p=16135 u=jalsamendi n=ansible INFO| TASK [Otra tarea] **************************************************************
+2026-12-01 06:18:26,950 p=16135 u=jalsamendi n=ansible INFO| ok: [127.0.0.1] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-12-01 06:18:26,969 p=16135 u=jalsamendi n=ansible INFO| ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-12-01 06:18:26,975 p=16135 u=jalsamendi n=ansible INFO| PLAY RECAP *********************************************************************
+2026-12-01 06:18:26,975 p=16135 u=jalsamendi n=ansible INFO| 127.0.0.1                  : ok=13   changed=0    unreachable=0    failed=0    skipped=1    rescued=0    ignored=0   
+2026-12-01 06:18:26,975 p=16135 u=jalsamendi n=ansible INFO| localhost                  : ok=14   changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   

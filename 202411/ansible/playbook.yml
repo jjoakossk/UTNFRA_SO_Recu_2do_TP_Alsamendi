@@ -1,0 +1,20 @@
+---
+- hosts: all
+  become: yes
+
+  tasks:
+    - include_role:
+        name: 2PRecuperatorio
+
+    - include_role:
+        name: Crea_Carpetas_Alsamendi
+
+    - include_role:
+        name: Cambia_Propiedad_Alsamendi
+
+    - include_role:
+        name: Sudoers_Alsamendi
+
+    - name: "Otra tarea"
+      debug:
+        msg: "Despues de la ejecucion del rol"
